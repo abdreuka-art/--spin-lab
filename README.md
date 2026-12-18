@@ -1,2 +1,2 @@
-# --spin-lab
+# -spin-lab
 Spin Lab PRO
